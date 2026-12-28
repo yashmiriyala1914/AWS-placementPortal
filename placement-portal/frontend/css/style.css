@@ -1,0 +1,105 @@
+/* Minimal global styles */
+/* Minimal global styles */
+body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+.container { max-width: 1100px; }
+
+/* Card styles */
+.card { background: white; border-radius: 8px; box-shadow: 0 1px 4px rgba(16,24,40,0.06); padding: 16px; }
+.job-card { transition: box-shadow .15s ease, transform .12s ease; }
+.job-card:focus, .job-card:hover { box-shadow: 0 6px 20px rgba(2,6,23,0.08); transform: translateY(-2px); outline: none; }
+
+/* Empty state */
+.empty-state { text-align: center; padding: 48px 16px; color: #6b7280; }
+
+/* Pagination */
+.pagination { display:flex; gap:8px; align-items:center; justify-content:center; margin-top:16px; }
+.page-btn { background:white; border:1px solid #e5e7eb; padding:6px 10px; border-radius:6px; cursor:pointer; }
+.page-btn[aria-current="true"] { background:#2563eb; color:white; border-color:#2563eb; }
+
+/* Accessible focus */
+:focus { outline: 3px solid rgba(37,99,235,0.15); outline-offset: 2px; }
+
+/* Landing page */
+body.landing-body {
+  background:
+    radial-gradient(ellipse at 50% 20%, rgba(219, 234, 254, 0.72), transparent 58%),
+    #f9fafb;
+}
+
+.landing-page {
+  max-width: 1100px;
+  padding-top: clamp(4rem, 10vh, 7rem);
+  padding-bottom: clamp(4rem, 10vh, 7rem);
+}
+
+.landing-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.landing-title {
+  font-size: clamp(2.5rem, 6vw, 4.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+.landing-title-accent {
+  color: #2563eb;
+}
+
+.landing-subtitle {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.landing-stats {
+  padding: 1.5rem;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 1.25rem;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.06);
+}
+
+.landing-stat {
+  padding: 0.5rem;
+}
+
+.landing-stat > span:first-child {
+  color: #1e3a8a;
+  font-size: 1.75rem;
+}
+
+.landing-stat > span:last-child {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+@media (max-width: 640px) {
+  .landing-page {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .landing-stats {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+    padding: 1rem;
+  }
+
+  .landing-stat {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.75rem 0.25rem;
+    text-align: left;
+  }
+
+  .landing-stat + .landing-stat {
+    border-top: 1px solid #e5e7eb;
+  }
+
+  .landing-stat > span:last-child {
+    margin-top: 0;
+  }
+}
+
